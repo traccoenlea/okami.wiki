@@ -1,13 +1,13 @@
 # …or create a new repository on the command line
- echo "# LibWab" >> README.md
+ echo "# okami" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
-git remote add origin https://github.com/traccoenlea/LibWab.git
+git remote add origin https://github.com/traccoenlea/okami.git
 git push -u origin master
 
 # …or push an existing repository from the command line
- git remote add origin https://github.com/traccoenlea/LibWab.git
+ git remote add origin https://github.com/traccoenlea/okami.git
 git push -u origin master
 
 
