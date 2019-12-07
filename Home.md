@@ -1,6 +1,8 @@
 Welcome to the okami wiki!
 
-
+mettre un proxy : 
 git config --global http.proxy http://cache-iutl.univ-artois.fr:3128
 
-git config --global https.proxy
+
+enlever un proxy : 
+git config --global --unset http.proxy
